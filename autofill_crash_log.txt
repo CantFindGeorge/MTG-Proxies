@@ -1,0 +1,247 @@
+[ERROR 2026-04-01 15:48:38,399] Uncaught exception
+Traceback (most recent call last):
+  File "src\utils.py", line 82, in wrapper
+  File "src\driver.py", line 220, in execute_javascript
+  File "selenium\webdriver\remote\webdriver.py", line 414, in execute_script
+  File "selenium\webdriver\remote\webdriver.py", line 354, in execute
+  File "selenium\webdriver\remote\errorhandler.py", line 229, in check_response
+selenium.common.exceptions.JavascriptException: Message: javascript error: Cannot read properties of undefined (reading 'Upload')
+  (Session info: chrome=146.0.7680.165)
+Stacktrace:
+	chromedriver!GetHandleVerifier [0x7ff716ff29c5+2ed785]
+	chromedriver!GetHandleVerifier [0x7ff716d1a0d0+14e90]
+	chromedriver!(No symbol) [0x7ff716a7db2d]
+	chromedriver!(No symbol) [0x7ff716a85ab1]
+	chromedriver!(No symbol) [0x7ff716a88f5f]
+	chromedriver!(No symbol) [0x7ff716b24f41]
+	chromedriver!(No symbol) [0x7ff716afff8a]
+	chromedriver!(No symbol) [0x7ff716b23b9b]
+	chromedriver!(No symbol) [0x7ff716ac9298]
+	chromedriver!(No symbol) [0x7ff716aca183]
+	chromedriver!GetHandleVerifier [0x7ff71701de0d+318bcd]
+	chromedriver!GetHandleVerifier [0x7ff717018588+313348]
+	chromedriver!GetHandleVerifier [0x7ff717039d7a+334b3a]
+	chromedriver!GetHandleVerifier [0x7ff716d36785+31545]
+	chromedriver!GetHandleVerifier [0x7ff716d3facc+3a88c]
+	chromedriver!GetHandleVerifier [0x7ff716d23634+1e3f4]
+	chromedriver!GetHandleVerifier [0x7ff716d237e6+1e5a6]
+	chromedriver!GetHandleVerifier [0x7ff716d07e37+2bf7]
+	KERNEL32!BaseThreadInitThunk [0x7ffa70af7374+14]
+	ntdll!RtlUserThreadStart [0x7ffa70c3cc91+21]
+
+[ERROR 2026-04-01 15:49:10,267] Uncaught exception
+Traceback (most recent call last):
+  File "src\utils.py", line 82, in wrapper
+  File "src\driver.py", line 220, in execute_javascript
+  File "selenium\webdriver\remote\webdriver.py", line 414, in execute_script
+  File "selenium\webdriver\remote\webdriver.py", line 354, in execute
+  File "selenium\webdriver\remote\errorhandler.py", line 229, in check_response
+selenium.common.exceptions.JavascriptException: Message: javascript error: setMode is not defined
+  (Session info: chrome=146.0.7680.165)
+Stacktrace:
+	chromedriver!GetHandleVerifier [0x7ff716ff29c5+2ed785]
+	chromedriver!GetHandleVerifier [0x7ff716d1a0d0+14e90]
+	chromedriver!(No symbol) [0x7ff716a7db2d]
+	chromedriver!(No symbol) [0x7ff716a85ab1]
+	chromedriver!(No symbol) [0x7ff716a88f5f]
+	chromedriver!(No symbol) [0x7ff716b24f41]
+	chromedriver!(No symbol) [0x7ff716afff8a]
+	chromedriver!(No symbol) [0x7ff716b23b9b]
+	chromedriver!(No symbol) [0x7ff716ac9298]
+	chromedriver!(No symbol) [0x7ff716aca183]
+	chromedriver!GetHandleVerifier [0x7ff71701de0d+318bcd]
+	chromedriver!GetHandleVerifier [0x7ff717018588+313348]
+	chromedriver!GetHandleVerifier [0x7ff717039d7a+334b3a]
+	chromedriver!GetHandleVerifier [0x7ff716d36785+31545]
+	chromedriver!GetHandleVerifier [0x7ff716d3facc+3a88c]
+	chromedriver!GetHandleVerifier [0x7ff716d23634+1e3f4]
+	chromedriver!GetHandleVerifier [0x7ff716d237e6+1e5a6]
+	chromedriver!GetHandleVerifier [0x7ff716d07e37+2bf7]
+	KERNEL32!BaseThreadInitThunk [0x7ffa70af7374+14]
+	ntdll!RtlUserThreadStart [0x7ffa70c3cc91+21]
+
+[ERROR 2026-04-01 15:49:17,406] Uncaught exception
+Traceback (most recent call last):
+  File "src\utils.py", line 82, in wrapper
+  File "src\driver.py", line 220, in execute_javascript
+  File "selenium\webdriver\remote\webdriver.py", line 414, in execute_script
+  File "selenium\webdriver\remote\webdriver.py", line 354, in execute
+  File "selenium\webdriver\remote\errorhandler.py", line 229, in check_response
+selenium.common.exceptions.JavascriptException: Message: javascript error: PageLayout is not defined
+  (Session info: chrome=146.0.7680.165)
+Stacktrace:
+	chromedriver!GetHandleVerifier [0x7ff716ff29c5+2ed785]
+	chromedriver!GetHandleVerifier [0x7ff716d1a0d0+14e90]
+	chromedriver!(No symbol) [0x7ff716a7db2d]
+	chromedriver!(No symbol) [0x7ff716a85ab1]
+	chromedriver!(No symbol) [0x7ff716a88f5f]
+	chromedriver!(No symbol) [0x7ff716b24f41]
+	chromedriver!(No symbol) [0x7ff716afff8a]
+	chromedriver!(No symbol) [0x7ff716b23b9b]
+	chromedriver!(No symbol) [0x7ff716ac9298]
+	chromedriver!(No symbol) [0x7ff716aca183]
+	chromedriver!GetHandleVerifier [0x7ff71701de0d+318bcd]
+	chromedriver!GetHandleVerifier [0x7ff717018588+313348]
+	chromedriver!GetHandleVerifier [0x7ff717039d7a+334b3a]
+	chromedriver!GetHandleVerifier [0x7ff716d36785+31545]
+	chromedriver!GetHandleVerifier [0x7ff716d3facc+3a88c]
+	chromedriver!GetHandleVerifier [0x7ff716d23634+1e3f4]
+	chromedriver!GetHandleVerifier [0x7ff716d237e6+1e5a6]
+	chromedriver!GetHandleVerifier [0x7ff716d07e37+2bf7]
+	KERNEL32!BaseThreadInitThunk [0x7ffa70af7374+14]
+	ntdll!RtlUserThreadStart [0x7ffa70c3cc91+21]
+
+[ERROR 2026-04-01 15:49:19,549] Uncaught exception
+Traceback (most recent call last):
+  File "src\utils.py", line 82, in wrapper
+  File "src\driver.py", line 220, in execute_javascript
+  File "selenium\webdriver\remote\webdriver.py", line 414, in execute_script
+  File "selenium\webdriver\remote\webdriver.py", line 354, in execute
+  File "selenium\webdriver\remote\errorhandler.py", line 229, in check_response
+selenium.common.exceptions.JavascriptException: Message: javascript error: PageLayout is not defined
+  (Session info: chrome=146.0.7680.165)
+Stacktrace:
+	chromedriver!GetHandleVerifier [0x7ff716ff29c5+2ed785]
+	chromedriver!GetHandleVerifier [0x7ff716d1a0d0+14e90]
+	chromedriver!(No symbol) [0x7ff716a7db2d]
+	chromedriver!(No symbol) [0x7ff716a85ab1]
+	chromedriver!(No symbol) [0x7ff716a88f5f]
+	chromedriver!(No symbol) [0x7ff716b24f41]
+	chromedriver!(No symbol) [0x7ff716afff8a]
+	chromedriver!(No symbol) [0x7ff716b23b9b]
+	chromedriver!(No symbol) [0x7ff716ac9298]
+	chromedriver!(No symbol) [0x7ff716aca183]
+	chromedriver!GetHandleVerifier [0x7ff71701de0d+318bcd]
+	chromedriver!GetHandleVerifier [0x7ff717018588+313348]
+	chromedriver!GetHandleVerifier [0x7ff717039d7a+334b3a]
+	chromedriver!GetHandleVerifier [0x7ff716d36785+31545]
+	chromedriver!GetHandleVerifier [0x7ff716d3facc+3a88c]
+	chromedriver!GetHandleVerifier [0x7ff716d23634+1e3f4]
+	chromedriver!GetHandleVerifier [0x7ff716d237e6+1e5a6]
+	chromedriver!GetHandleVerifier [0x7ff716d07e37+2bf7]
+	KERNEL32!BaseThreadInitThunk [0x7ffa70af7374+14]
+	ntdll!RtlUserThreadStart [0x7ffa70c3cc91+21]
+
+[ERROR 2026-04-01 15:49:20,379] Uncaught exception
+Traceback (most recent call last):
+  File "src\utils.py", line 82, in wrapper
+  File "src\driver.py", line 220, in execute_javascript
+  File "selenium\webdriver\remote\webdriver.py", line 414, in execute_script
+  File "selenium\webdriver\remote\webdriver.py", line 354, in execute
+  File "selenium\webdriver\remote\errorhandler.py", line 229, in check_response
+selenium.common.exceptions.JavascriptException: Message: javascript error: PageLayout is not defined
+  (Session info: chrome=146.0.7680.165)
+Stacktrace:
+	chromedriver!GetHandleVerifier [0x7ff716ff29c5+2ed785]
+	chromedriver!GetHandleVerifier [0x7ff716d1a0d0+14e90]
+	chromedriver!(No symbol) [0x7ff716a7db2d]
+	chromedriver!(No symbol) [0x7ff716a85ab1]
+	chromedriver!(No symbol) [0x7ff716a88f5f]
+	chromedriver!(No symbol) [0x7ff716b24f41]
+	chromedriver!(No symbol) [0x7ff716afff8a]
+	chromedriver!(No symbol) [0x7ff716b23b9b]
+	chromedriver!(No symbol) [0x7ff716ac9298]
+	chromedriver!(No symbol) [0x7ff716aca183]
+	chromedriver!GetHandleVerifier [0x7ff71701de0d+318bcd]
+	chromedriver!GetHandleVerifier [0x7ff717018588+313348]
+	chromedriver!GetHandleVerifier [0x7ff717039d7a+334b3a]
+	chromedriver!GetHandleVerifier [0x7ff716d36785+31545]
+	chromedriver!GetHandleVerifier [0x7ff716d3facc+3a88c]
+	chromedriver!GetHandleVerifier [0x7ff716d23634+1e3f4]
+	chromedriver!GetHandleVerifier [0x7ff716d237e6+1e5a6]
+	chromedriver!GetHandleVerifier [0x7ff716d07e37+2bf7]
+	KERNEL32!BaseThreadInitThunk [0x7ffa70af7374+14]
+	ntdll!RtlUserThreadStart [0x7ffa70c3cc91+21]
+
+[ERROR 2026-04-01 15:49:21,001] Uncaught exception
+Traceback (most recent call last):
+  File "src\utils.py", line 82, in wrapper
+  File "src\driver.py", line 220, in execute_javascript
+  File "selenium\webdriver\remote\webdriver.py", line 414, in execute_script
+  File "selenium\webdriver\remote\webdriver.py", line 354, in execute
+  File "selenium\webdriver\remote\errorhandler.py", line 229, in check_response
+selenium.common.exceptions.JavascriptException: Message: javascript error: PageLayout is not defined
+  (Session info: chrome=146.0.7680.165)
+Stacktrace:
+	chromedriver!GetHandleVerifier [0x7ff716ff29c5+2ed785]
+	chromedriver!GetHandleVerifier [0x7ff716d1a0d0+14e90]
+	chromedriver!(No symbol) [0x7ff716a7db2d]
+	chromedriver!(No symbol) [0x7ff716a85ab1]
+	chromedriver!(No symbol) [0x7ff716a88f5f]
+	chromedriver!(No symbol) [0x7ff716b24f41]
+	chromedriver!(No symbol) [0x7ff716afff8a]
+	chromedriver!(No symbol) [0x7ff716b23b9b]
+	chromedriver!(No symbol) [0x7ff716ac9298]
+	chromedriver!(No symbol) [0x7ff716aca183]
+	chromedriver!GetHandleVerifier [0x7ff71701de0d+318bcd]
+	chromedriver!GetHandleVerifier [0x7ff717018588+313348]
+	chromedriver!GetHandleVerifier [0x7ff717039d7a+334b3a]
+	chromedriver!GetHandleVerifier [0x7ff716d36785+31545]
+	chromedriver!GetHandleVerifier [0x7ff716d3facc+3a88c]
+	chromedriver!GetHandleVerifier [0x7ff716d23634+1e3f4]
+	chromedriver!GetHandleVerifier [0x7ff716d237e6+1e5a6]
+	chromedriver!GetHandleVerifier [0x7ff716d07e37+2bf7]
+	KERNEL32!BaseThreadInitThunk [0x7ffa70af7374+14]
+	ntdll!RtlUserThreadStart [0x7ffa70c3cc91+21]
+
+[ERROR 2026-04-01 15:49:21,760] Uncaught exception
+Traceback (most recent call last):
+  File "src\utils.py", line 82, in wrapper
+  File "src\driver.py", line 220, in execute_javascript
+  File "selenium\webdriver\remote\webdriver.py", line 414, in execute_script
+  File "selenium\webdriver\remote\webdriver.py", line 354, in execute
+  File "selenium\webdriver\remote\errorhandler.py", line 229, in check_response
+selenium.common.exceptions.JavascriptException: Message: javascript error: PageLayout is not defined
+  (Session info: chrome=146.0.7680.165)
+Stacktrace:
+	chromedriver!GetHandleVerifier [0x7ff716ff29c5+2ed785]
+	chromedriver!GetHandleVerifier [0x7ff716d1a0d0+14e90]
+	chromedriver!(No symbol) [0x7ff716a7db2d]
+	chromedriver!(No symbol) [0x7ff716a85ab1]
+	chromedriver!(No symbol) [0x7ff716a88f5f]
+	chromedriver!(No symbol) [0x7ff716b24f41]
+	chromedriver!(No symbol) [0x7ff716afff8a]
+	chromedriver!(No symbol) [0x7ff716b23b9b]
+	chromedriver!(No symbol) [0x7ff716ac9298]
+	chromedriver!(No symbol) [0x7ff716aca183]
+	chromedriver!GetHandleVerifier [0x7ff71701de0d+318bcd]
+	chromedriver!GetHandleVerifier [0x7ff717018588+313348]
+	chromedriver!GetHandleVerifier [0x7ff717039d7a+334b3a]
+	chromedriver!GetHandleVerifier [0x7ff716d36785+31545]
+	chromedriver!GetHandleVerifier [0x7ff716d3facc+3a88c]
+	chromedriver!GetHandleVerifier [0x7ff716d23634+1e3f4]
+	chromedriver!GetHandleVerifier [0x7ff716d237e6+1e5a6]
+	chromedriver!GetHandleVerifier [0x7ff716d07e37+2bf7]
+	KERNEL32!BaseThreadInitThunk [0x7ffa70af7374+14]
+	ntdll!RtlUserThreadStart [0x7ffa70c3cc91+21]
+
+[ERROR 2026-04-01 16:14:50,991] Uncaught exception
+Traceback (most recent call last):
+  File "src\utils.py", line 82, in wrapper
+  File "src\driver.py", line 486, in is_user_authenticated
+  File "selenium\webdriver\remote\webdriver.py", line 778, in find_elements
+  File "selenium\webdriver\remote\webdriver.py", line 354, in execute
+  File "selenium\webdriver\remote\errorhandler.py", line 228, in check_response
+selenium.common.exceptions.UnexpectedAlertPresentException: Alert Text: The email address and password you entered do not match any accounts on record.
+Please make sure that you have correctly entered the email address associated with your account.
+Message: unexpected alert open: {Alert text : The email address and password you entered do not match any accounts on record.
+Please make sure that you have correctly entered the email address associated with your account.}
+  (Session info: chrome=146.0.7680.165)
+Stacktrace:
+	chromedriver!GetHandleVerifier [0x7ff716ff29c5+2ed785]
+	chromedriver!GetHandleVerifier [0x7ff716d1a0d0+14e90]
+	chromedriver!(No symbol) [0x7ff716a7db2d]
+	chromedriver!(No symbol) [0x7ff716b2461b]
+	chromedriver!(No symbol) [0x7ff716ac9298]
+	chromedriver!(No symbol) [0x7ff716aca183]
+	chromedriver!GetHandleVerifier [0x7ff71701de0d+318bcd]
+	chromedriver!GetHandleVerifier [0x7ff717018588+313348]
+	chromedriver!GetHandleVerifier [0x7ff717039d7a+334b3a]
+	chromedriver!GetHandleVerifier [0x7ff716d36785+31545]
+	chromedriver!GetHandleVerifier [0x7ff716d3facc+3a88c]
+	chromedriver!GetHandleVerifier [0x7ff716d23634+1e3f4]
+	chromedriver!GetHandleVerifier [0x7ff716d237e6+1e5a6]
+	chromedriver!GetHandleVerifier [0x7ff716d07e37+2bf7]
+	KERNEL32!BaseThreadInitThunk [0x7ffa70af7374+14]
+	ntdll!RtlUserThreadStart [0x7ffa70c3cc91+21]
+
